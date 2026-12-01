@@ -8,6 +8,7 @@ title: AI 与计算机资料库
 
 ## 人工智能
 
+- [More agents, fewer blind spots: Inside GitHub Copilot code review](items/38e7f0747aa5534c86ff.html) | 标签：GitHub · 软件开发 · 开发者生态
 - [How to choose the next safe step in application modernization](items/7d5c43e3274406d0b126.html) | 标签：GitHub · 软件开发 · 开发者生态
 - [Build once, run on any agent: A practical guide to agent skills](items/8bc9138e516754eb5478.html) | 标签：GitHub · 软件开发 · 开发者生态
 - [Beyond code generation: A developer's guide to agentic engineering](items/aff32afb63af01e7ea9a.html) | 标签：GitHub · 软件开发 · 开发者生态
